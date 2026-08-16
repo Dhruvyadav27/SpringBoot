@@ -2,6 +2,6 @@
 <project version="4">
   <component name="VcsDirectoryMappings">
     <mapping directory="" vcs="Git" />
-    <mapping directory="$PROJECT_DIR$/spring/SpringCoreDemo/SpringBoot" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/SpringCore/SpringCoreDemo/SpringBoot" vcs="Git" />
   </component>
 </project>
